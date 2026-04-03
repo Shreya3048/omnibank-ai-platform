@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package session;
+
+service SessionService {
+  rpc GetSession (SessionRequest) returns (SessionResponse);
+  rpc UpdateSession (UpdateRequest) returns (SessionResponse);
+  rpc MergeChannels (MergeRequest) returns (SessionResponse);
+}
+
+message SessionRequest {
+  string session_id = 1;
+}
+
+message UpdateRequest {
+  string session_id = 1;
+  string session_data_json = 2;
+}
+
+message MergeRequest {
+  string old_session_id = 1;
+  string new_session_id = 2;
+}
+
+message SessionResponse {
+  bool success = 1;
+  string session_data_json = 2;
+  string error_message = 3;
+}
