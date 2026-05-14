@@ -1,3 +1,19 @@
+# 🏦 OmniBank AI Platform — Swara
+
+![Flutter](https://img.shields.io/badge/Flutter-Dart-blue?logo=flutter)
+![Python](https://img.shields.io/badge/Python-FastAPI-green?logo=python)
+![Gemini](https://img.shields.io/badge/Google-Gemini%202.0%20Flash-orange?logo=google)
+![Docker](https://img.shields.io/badge/Docker-15%20Microservices-2496ED?logo=docker)
+![Kafka](https://img.shields.io/badge/Apache-Kafka-black?logo=apachekafka)
+
+> Emotion-aware bilingual AI kiosk for public sector banks — Swara replaces human 
+> tellers with a conversational AI agent (Hindi + English), powered by Gemini 2.0, 
+> RoBERTa, DistilBERT, XGBoost+SHAP, and a ChromaDB RAG pipeline across 
+> 15 Docker microservices.
+
+[![LinkedIn](https://img.shields.io/badge/Built%20by-Shreya%20Kumari-blue?logo=linkedin)](https://www.linkedin.com/in/shreya-kumari3048/)
+
+---
 # Omnichannel AI Self-Service Banking Platform
 
 Welcome to the **Omnichannel AI Self-Service Banking Platform** repository! This project represents a state-of-the-art, AI-powered banking ecosystem designed to operate seamlessly across multiple interfaces, offering an intelligent, emotion-aware, and secure experience for our users.
